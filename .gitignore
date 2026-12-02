@@ -1,0 +1,21 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Configuracoes locais e credenciais
+.env
+.env.*
+!.env.example
+.aws/
+
+# Logs
+*.log
+
+# Documento academico com dados pessoais
+/Prática.pdf
